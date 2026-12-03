@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+.vs/
+steam_appid.txt
+cs2_offsets.json
