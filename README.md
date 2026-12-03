@@ -1,7 +1,7 @@
 # cs2-targetted-crasher
 
 **THIS PROGRAM MAY OR MAY NOT BE VAC SAFE, READS GAME DATA**
-
+[my youtube](https://www.youtube.com/@prevexclamationpoint)
 ![Project Screenshot](https://i.imgur.com/pQ9yFS1.png)
 
 ## Info
