@@ -1,5 +1,7 @@
 # cs2-targetted-crasher
 
+**RUN AS ADMIN**
+
 **THIS PROGRAM MAY OR MAY NOT BE VAC SAFE, READS GAME DATA**
 
 
